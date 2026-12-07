@@ -1,23 +1,54 @@
-# AI Web Page Project
+# 🌐 AI Web Page Project
 
-This project contains two independent, responsive HTML websites created with assistance from ChatGPT:
+**Welcome to my web development project!**
 
-- `family/index.html` — a fictional family website.
-- `personal/index.html` — a personal student portfolio.
+This repository contains two webpages built with HTML and CSS. It also represents part of my journey into programming, artificial intelligence, and software development.
 
-## Preview locally
-Open either `index.html` file in a web browser.
+---
 
-## Publish with GitHub Pages
-1. Create a public GitHub repository (for example, `ai-webpage-project`).
-2. Upload the `family` and `personal` folders to the repository's main branch.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)` folder, then save.
-6. When GitHub Pages finishes publishing, the repository site will be available at:
-   `https://YOUR-GITHUB-USERNAME.github.io/ai-webpage-project/`
-7. The two pages will be:
-   - `https://YOUR-GITHUB-USERNAME.github.io/ai-webpage-project/family/`
-   - `https://YOUR-GITHUB-USERNAME.github.io/ai-webpage-project/personal/`
+## 📂 Project Overview
 
-Replace `YOUR-GITHUB-USERNAME` with your actual GitHub username. Do not submit the example links until GitHub Pages has published the site and you have opened both links to test them.
+| Folder | Description |
+|---|---|
+| `family/` | A fictional family webpage featuring family members, hobbies, and activities. |
+| `personal/` | A webpage introducing my interests, education, and future goals. |
+
+## 💻 Technologies
+
+- HTML5
+- CSS3
+- Git & GitHub
+- AI-assisted development
+
+## 🎮 A Little About Me
+
+I'm currently studying Artificial Intelligence at CPCC, but one of my biggest interests is **game development**.
+
+My programming journey started with exploring different game development engines and programming languages. I've spent time experimenting with:
+
+- **Unity** – Exploring game development and interactive environments.
+- **GameMaker** – Learning the basics of creating games.
+- **Godot** – Experimenting with another game development engine.
+- **C++** – Learning programming fundamentals and object-oriented programming.
+
+My long-term goal is to develop my own games using Unreal Engine. I'm particularly interested in creating 3D platformers and games with the kind of personality and movement found in classic platforming adventures.
+
+I'm also interested in how artificial intelligence can be used to create smarter game characters, better gameplay experiences, and more interactive worlds.
+
+## 🚀 What I'm Learning
+
+Through my coursework and personal projects, I'm continuing to develop my skills in:
+
+- Programming and problem-solving
+- Artificial intelligence
+- Web development
+- Object-oriented programming
+- Game development
+
+## 🔗 Viewing the Project
+
+You can explore the webpages by opening their respective `index.html` files in a web browser.
+
+---
+
+*Every project is another opportunity to learn something new. This is one more step in my journey as a programmer and aspiring game developer.*
