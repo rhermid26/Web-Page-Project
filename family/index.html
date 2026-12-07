@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet the fictional Morgan family, their interests, pets, and latest vacation.">
+  <title>The Morgan Family | Our Little Corner</title>
+  <style>
+    :root{--ink:#24313a;--muted:#667780;--cream:#fffaf2;--paper:#ffffff;--green:#547b69;--peach:#f2b995;--line:#e9e2d8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+    a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}.topbar{padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{font-weight:800;letter-spacing:.04em}.nav{display:flex;gap:20px;flex-wrap:wrap}.nav a{text-decoration:none;color:var(--muted);font-size:.94rem}.nav a:hover{color:var(--green)}
+    .hero{margin:18px auto 54px;padding:72px 7%;border-radius:28px;background:linear-gradient(120deg,#dce9df,#f9dfc9 58%,#f6c8ad);position:relative;overflow:hidden}
+    .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:700;color:#496b5b}.hero h1{font-family:Georgia,serif;font-size:clamp(2.7rem,7vw,5.5rem);line-height:1.02;margin:12px 0;max-width:720px}.hero p{max-width:620px;color:#46565b;font-size:1.08rem}
+    .hero-mark{position:absolute;right:5%;bottom:-30px;font-size:clamp(7rem,18vw,13rem);opacity:.22;transform:rotate(-12deg)}
+    .section{padding:20px 0 52px}.section-head{margin-bottom:24px}.section-head span{color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:.15em;font-size:.75rem}.section h2{font:2.25rem Georgia,serif;margin:4px 0 8px}.intro{color:var(--muted);max-width:700px;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 24px #3344330a}
+    .person-icon{width:58px;height:58px;border-radius:18px;background:#edf3ed;display:grid;place-items:center;font-size:1.8rem;margin-bottom:14px}.card h3{font:1.35rem Georgia,serif;margin:0}.role{color:var(--green);font-weight:700;font-size:.88rem;margin:2px 0 10px}.card p{color:var(--muted);margin:0}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.feature{background:#e9f0e9;border-radius:22px;padding:28px}.feature.peach{background:#fae9dc}.feature h3{font:1.6rem Georgia,serif;margin:0 0 8px}.feature p{margin:0;color:#56656a}
+    .pet-row{display:flex;gap:16px;align-items:center;margin-top:14px}.pet{font-size:2.3rem;background:#fff;border-radius:16px;padding:8px 12px}.trip{background:#2f5148;color:white;border-radius:24px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center}.trip h2{font:2rem Georgia,serif;margin:4px 0 10px}.trip p{color:#e1ebe5}.trip-art{font-size:6rem;text-align:center;background:#ffffff18;border-radius:20px;padding:22px}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.two-col,.trip{grid-template-columns:1fr}.trip-art{font-size:4rem}.hero-mark{right:0}}
+    @media(max-width:520px){.grid{grid-template-columns:1fr}.topbar{align-items:flex-start;flex-direction:column}.nav{gap:12px}.hero{padding:50px 7%}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <div class="brand">THE MORGAN FAMILY</div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#family">Meet us</a><a href="#pets">Pets</a><a href="#vacation">Our vacation</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Five people · Two pets · One busy home</div>
+      <h1>Our little corner<br>of the world.</h1>
+      <p>We are the Morgan family. We like weekend adventures, loud dinner conversations, cheering from the sidelines, and finding reasons to celebrate the small stuff.</p>
+      <div class="hero-mark" aria-hidden="true">⌂</div>
+    </section>
+
+    <section class="section" id="family">
+      <div class="section-head"><span>Meet the crew</span><h2>Five different personalities, one team.</h2><p class="intro">This is a fictional family created for a web design project. Each person has their own interests, goals, and schedule.</p></div>
+      <div class="grid">
+        <article class="card"><div class="person-icon">👩🏻‍🍳</div><h3>Elena Morgan</h3><div class="role">Mother · Community college instructor</div><p>Elena teaches culinary basics three days a week and volunteers at the neighborhood food pantry. At home, she experiments with new recipes and keeps the family calendar from becoming total chaos.</p></article>
+        <article class="card"><div class="person-icon">👨🏽‍🔧</div><h3>David Morgan</h3><div class="role">Father · Automotive technician</div><p>David works at a local repair shop. He enjoys fixing things, taking long bike rides, and helping the kids with science projects—even when the kitchen table becomes a small laboratory.</p></article>
+        <article class="card"><div class="person-icon">🎓</div><h3>Jordan Morgan</h3><div class="role">Oldest child · 20 · College student</div><p>Jordan studies environmental science at a state university. They are part of the campus hiking club, help with a creek-cleanup group, and earned a place on the dean's list last semester.</p></article>
+        <article class="card"><div class="person-icon">⚽</div><h3>Maya Morgan</h3><div class="role">Middle child · 16 · High school student</div><p>Maya plays midfield on the school soccer team and sings in the choir. She recently received an academic award in biology and helps coach younger players at a weekend soccer clinic.</p></article>
+        <article class="card"><div class="person-icon">🎨</div><h3>Leo Morgan</h3><div class="role">Youngest child · 12 · Middle school student</div><p>Leo belongs to the robotics club, takes drawing lessons, and loves building elaborate worlds with model kits. His team won a school showcase for a small recycled-materials robot.</p></article>
+        <article class="card"><div class="person-icon">💛</div><h3>Family tradition</h3><div class="role">Friday night dinner</div><p>When everyone's schedules allow, the family makes dinner together. Jordan joins by video call when away at college, and everyone gets a turn choosing the dessert.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="pets">
+      <div class="section-head"><span>Four-legged family members</span><h2>The pets run the house.</h2></div>
+      <div class="two-col">
+        <div class="feature"><div class="pet-row"><div class="pet">🐕</div><div><h3>Scout</h3><strong>Golden retriever · 5 years old</strong></div></div><p>Scout is happiest on a trail, in the backyard, or waiting for someone to drop a snack. He thinks every visitor came specifically to see him.</p></div>
+        <div class="feature peach"><div class="pet-row"><div class="pet">🐈</div><div><h3>Pixel</h3><strong>Tabby cat · 3 years old</strong></div></div><p>Pixel prefers sunny windowsills and quiet naps. She has claimed the warmest chair in the house and rarely accepts that it belongs to anyone else.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="vacation">
+      <div class="trip">
+        <div><div class="eyebrow" style="color:#c4dfcc">Summer family getaway</div><h2>Blue Ridge Mountain weekend</h2><p>Last summer, the Morgans spent a long weekend near Asheville, North Carolina. They hiked an easy section of the Blue Ridge Mountains, explored a local art market, visited a waterfall, and had a picnic with a mountain view. Jordan came home from college for the trip, and Scout joined the outdoor adventures. The favorite memory was getting caught in a brief summer rainstorm and laughing all the way back to the car.</p></div>
+        <div class="trip-art" aria-hidden="true">🏞️ 🌲</div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">The Morgan Family · A fictional family website created for a class project.</div></footer>
+</body>
+</html>
